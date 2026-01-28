@@ -1,0 +1,17 @@
+{
+  "com.liferay.client.extension.type.configuration.CETConfiguration~nl-marketing-accelerator-custom-element" : {
+    ":configurator:policy" : "force",
+    "baseURL" : "${portalURL}/o/nl-marketing-accelerator-frontend",
+    "buildTimestamp" : 1762146827694,
+    "description" : "",
+    "dxp.lxc.liferay.com.virtualInstanceId" : "default",
+    "name" : "Marketing Accelerator",
+    "projectId" : "nlmarketingacceleratorfrontend",
+    "projectName" : "nl-marketing-accelerator-frontend",
+    "properties" : [ ],
+    "sourceCodeURL" : "",
+    "type" : "customElement",
+    "typeSettings" : [ "friendlyURLMapping=nl-marketing-accelerator", "instanceable=false", "urls=js/main.js", "useESM=true", "portletCategoryName=category.client-extensions", "htmlElementName=nl-marketing-accelerator" ],
+    "webContextPath" : "/nl-marketing-accelerator-frontend"
+  }
+}
