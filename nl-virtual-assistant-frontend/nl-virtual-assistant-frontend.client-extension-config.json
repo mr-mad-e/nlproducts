@@ -1,0 +1,47 @@
+{
+  "com.liferay.client.extension.type.configuration.CETConfiguration~nl-virtual-assistant" : {
+    ":configurator:policy" : "force",
+    "baseURL" : "${portalURL}/o/nl-virtual-assistant-frontend",
+    "buildTimestamp" : 1762008953642,
+    "description" : "",
+    "dxp.lxc.liferay.com.virtualInstanceId" : "default",
+    "name" : "NL AI Chat",
+    "projectId" : "nlvirtualassistantfrontend",
+    "projectName" : "nl-virtual-assistant-frontend",
+    "properties" : [ ],
+    "sourceCodeURL" : "",
+    "type" : "globalJS",
+    "typeSettings" : [ "useESM=true", "url=js/main.js" ],
+    "webContextPath" : "/nl-virtual-assistant-frontend"
+  },
+  "com.liferay.client.extension.type.configuration.CETConfiguration~nl-virtual-assistant-element" : {
+    ":configurator:policy" : "force",
+    "baseURL" : "${portalURL}/o/nl-virtual-assistant-frontend",
+    "buildTimestamp" : 1762008953642,
+    "description" : "",
+    "dxp.lxc.liferay.com.virtualInstanceId" : "default",
+    "name" : "NL AI Chat Assistant",
+    "projectId" : "nlvirtualassistantfrontend",
+    "projectName" : "nl-virtual-assistant-frontend",
+    "properties" : [ ],
+    "sourceCodeURL" : "",
+    "type" : "customElement",
+    "typeSettings" : [ "friendlyURLMapping=nl-virtual-assistant", "instanceable=false", "urls=js/main.js", "useESM=true", "portletCategoryName=category.client-extensions", "htmlElementName=nl-virtual-assistant" ],
+    "webContextPath" : "/nl-virtual-assistant-frontend"
+  },
+  "com.liferay.client.extension.type.configuration.CETConfiguration~nl-virtual-assistant-manager" : {
+    ":configurator:policy" : "force",
+    "baseURL" : "${portalURL}/o/nl-virtual-assistant-frontend",
+    "buildTimestamp" : 1762008953642,
+    "description" : "",
+    "dxp.lxc.liferay.com.virtualInstanceId" : "default",
+    "name" : "NL AI Chat Manager",
+    "projectId" : "nlvirtualassistantfrontend",
+    "projectName" : "nl-virtual-assistant-frontend",
+    "properties" : [ ],
+    "sourceCodeURL" : "",
+    "type" : "customElement",
+    "typeSettings" : [ "friendlyURLMapping=nl-virtual-assistant-manager", "instanceable=false", "urls=js/main.js", "useESM=true", "portletCategoryName=category.client-extensions", "htmlElementName=nl-virtual-assistant-manager" ],
+    "webContextPath" : "/nl-virtual-assistant-frontend"
+  }
+}
